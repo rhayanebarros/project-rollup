@@ -1,0 +1,25 @@
+{
+  "name": "meu-projeto-rollup",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "cross-env NODE_ENV=development rollup -c -w",
+    "build": "cross-env NODE_ENV=production rollup -c"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.0",
+    "@babel/preset-env": "^7.25.0",
+    "@rollup/plugin-babel": "^6.0.4",
+    "@rollup/plugin-commonjs": "^25.0.8",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@rollup/plugin-terser": "^0.4.4",
+    "cross-env": "^7.0.3",
+    "cssnano": "^7.1.1",
+    "postcss": "^8.5.6",
+    "rollup": "^4.21.2",
+    "rollup-plugin-delete": "^3.0.1",
+    "rollup-plugin-livereload": "^2.0.5",
+    "rollup-plugin-sass": "^1.2.3",
+    "rollup-plugin-serve": "^3.0.0"
+  }
+}
